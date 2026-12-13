@@ -43,8 +43,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/OpenLF2/OpenLF2.git
-        tag: v1.2.0
-        commit: 6942db7cfaddf2e65eb45e4a4d4632120dc968f7
+        tag: v1.2.1
+        commit: 0b3acf8b5f481e608a84a774b38d425ccdf37568
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
